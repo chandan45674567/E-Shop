@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-Shop</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class = "container">
+            <a href="index.html" class="logo">E-SHOP</a>
+            <form method="post" class="search">
+                <input type="search" name="search" id="search" placeholder="Search product..." required>
+                <button class="btn search">Search</button> 
+            </form>
+        </div>
+    </nav>
+
+    <section class="container">
+        <div class="left-side">
+            <main class="categories">
+                <h4>Categories</h4>
+                <div id="categories"></div>
+            </main>
+        </div>
+        <div class="right-side">
+            <div class="title">
+                <h1>Products</h1>
+            </div>
+            <div id="products"></div>
+        </div>
+    </section>
+    <script src="./app.js"></script>
+</body>
+</html>
